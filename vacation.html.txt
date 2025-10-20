@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <link rel="stylesheet" href="styles.css">
+            <title>Web Design and Development Final</title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <style>
+                img {
+      max-width: 100%; /* Image will not exceed 100% of its parent's width */
+      max-height: 500px; /* Image will not exceed 500 pixels in height */
+      height: auto; /* Maintains aspect ratio when width or max-width changes */
+    }
+                * {
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: times-new-roman; //thematic from the paper 
+            }
+
+
+        header {
+            background-color: tan;
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            color: white;
+}
+
+nav {
+  height: 300px;
+  background: white;
+  padding: 20px;
+}
+
+/*this is my unordered list, or first of*/
+nav ul {
+  padding: 0;
+}
+
+article {
+  padding: 20px;
+  background-color: brown;
+  height: 300px;
+}
+
+</style>
+</head>
+<body>
+
+
+<header>
+  <h2>Prague, of the Czech Republic</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="https://www.solosophie.com/wp-content/uploads/2019/08/old_town_hall_tower_view-1024x683.jpg">My City of Choice</a></li>
+      <p>St. Vitus Cathedral<p>
+      <li><a href="https://livingprague.com/wp-content/uploads/2020/07/czech-food-moravsky-vrabec.jpg">Local Cuisine</a></li>
+      <p>Marovian Sparrow<p>
+      <li><a href="https://www.astronomy.com/wp-content/uploads/2024/05/Prague-Astronomical-Clock.jpeg">Attractions</a></li>
+      <p>The Old Town Astronomical Clock<p>
+    </ul>
+   
+
+ 
+  </nav>
+  
+  <article>
+    <h1>Rationale</h1>
+    <p>The primary reason for visiting the capital city of the Czech Republic is in academic curiosity. I am by no means a intellectual or scholar of repute, but the masters of theology and academia that have traveled to this city already create an aire of excitement for me. In hopes of of furthering my knowledge on the Bohemian regions rich history, a vacation to Prague simply cannot be passed up.</p>
+    <p>The primary focuses for me are the Castle, the Cathedral, and the Old Town Square.</p>
+
+  </article>
+</section>
+
+
+
+</body>
+</html>

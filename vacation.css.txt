@@ -1,0 +1,41 @@
+body, header, h1, h2, p, section {
+    margin: 20px;
+    padding: 30px;
+
+    border: 15px;
+}
+
+body {
+    background-color: #ccc;
+    font-family: Times-new-roman;
+}
+
+header {
+    background-color: #F5F5DC;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    max-width: 800px;
+    margin: 10px ;
+    padding: 20px;
+    background-color: #c19a6b;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #654420;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: circle;
+    margin-left: 20px;
+}
